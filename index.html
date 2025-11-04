@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="main-doc">
+        <section class="main-section" id="Introduction_to_JavaScript">
+            <header>Introduction to JavaScript</header>
+            <p>JavaScript is a versatile programming language that powers the modern web. It enables interactive and dynamic content on websites, making it an essential skill for web developers.</p>
+            <p>This documentation will cover the fundamental concepts of JavaScript programming.</p>
+            <p>Before you begin, make sure you have:</p>
+            <ul>
+                <li>A modern web browser (Chrome, Firefox, or Edge)</li>
+                <li>A text editor or IDE</li>
+                <li>Basic understanding of HTML and CSS</li>
+            </ul>
+        </section>
+        
+        <section class="main-section" id="Variables_and_Data_Types">
+            <header>Variables and Data Types</header>
+            <p>JavaScript uses the keywords var, let, and const to declare variables. Each has its own scope and usage:</p>
+            <code>let name = "John";</code>
+            <code>const PI = 3.14159;</code>
+            <code>var oldVariable = "legacy code";</code>
+            <p>Modern JavaScript prefers let and const over var. Use const for values that won't change, and let for variables that will be reassigned.</p>
+            <p>JavaScript has several basic data types including strings, numbers, booleans, null, and undefined.</p>
+        </section>
+        
+        <section class="main-section" id="Functions_and_Scope">
+            <header>Functions and Scope</header>
+            <p>Functions are reusable blocks of code that can accept parameters and return values. They are fundamental to JavaScript programming.</p>
+            <p>Functions can be declared in several ways:</p>
+            <code>function greet(name) {
+    return "Hello, " + name + "!";
+}</code>
+        </section>
+        
+        <section class="main-section" id="Arrays_and_Objects">
+            <header>Arrays and Objects</header>
+            <p>Arrays and objects are complex data types that can store multiple values. Arrays are ordered lists, while objects store key-value pairs.</p>
+            <p>Common array and object operations include:</p>
+            <ul>
+                <li>Adding and removing elements</li>
+                <li>Iterating through values</li>
+                <li>Accessing nested properties</li>
+                <li>Array methods like map, filter, and reduce</li>
+            </ul>
+        </section>
+        
+        <section class="main-section" id="DOM_Manipulation">
+            <header>DOM Manipulation</header>
+            <p>The Document Object Model (DOM) is a programming interface for HTML documents. It represents the page as a tree of objects that can be modified with JavaScript.</p>
+            <p>Common DOM operations include:</p>
+            <code>document.getElementById('myElement');</code>
+            <code>element.addEventListener('click', function() {
+    // Handle click event
+});</code>
+        </section>
+        <nav id="navbar">
+            <header>JavaScript Guide</header>
+            <a class="nav-link" href="#Introduction_to_JavaScript">Introduction to JavaScript</a>
+            <a class="nav-link" href="#Variables_and_Data_Types">Variables and Data Types</a>
+            <a class="nav-link" href="#Functions_and_Scope">Functions and Scope</a>
+            <a class="nav-link" href="#Arrays_and_Objects">Arrays and Objects</a>
+            <a class="nav-link" href="#DOM_Manipulation">DOM Manipulation</a>
+        </nav>
+    </main>
+</body>
+</html>
